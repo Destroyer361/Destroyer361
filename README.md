@@ -96,9 +96,17 @@
 
 ## `>_` ./contact --connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00e5ff?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=0d1117)](https://www.linkedin.com/in/CHANGE_ME)
-[![Instagram](https://img.shields.io/badge/Instagram-@CHANGE__ME-00e5ff?style=for-the-badge&logo=instagram&logoColor=00e5ff&labelColor=0d1117)](https://www.instagram.com/CHANGE_ME)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-00e5ff?style=for-the-badge&logo=gmail&logoColor=00e5ff&labelColor=0d1117)](mailto:CHANGE_ME@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/anurag-prajapati-cybersecurity">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00e5ff?style=for-the-badge" alt="LinkedIn">
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anurag200321@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-00e5ff?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
+  <a href="https://anurag-portfolio-delta-beige.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00e5ff?style=for-the-badge" alt="Portfolio">
+  </a>
+</p>
 
 ⭐ If you like my projects, give them a star.
 
