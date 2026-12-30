@@ -38,15 +38,18 @@
 
 ## `>_` ./skills --languages
 
-![Skills](https://skillicons.dev/icons?i=python,flask,html,css,js,bash,linux,git,github&theme=dark)
+<p>
+  <img src="https://skillicons.dev/icons?i=py,flask,js,linux" alt="Python, Flask, JavaScript, Linux">
+</p>
 
 ---
 
 ## `>_` ./env --operating-systems
 
-![Kali](https://img.shields.io/badge/Kali%20Linux-00e5ff?style=for-the-badge&logo=kalilinux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-00e5ff?style=for-the-badge&logo=ubuntu&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-00e5ff?style=for-the-badge&logo=windows&logoColor=black)
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-00e5ff?style=for-the-badge&logo=kalilinux&logoColor=black" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Windows-00e5ff?style=for-the-badge" alt="Windows">
+</p>
 
 ---
 
